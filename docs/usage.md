@@ -72,6 +72,37 @@ The `results()` method also auto-detects the strategy:
 $paginated = filter(Product::class)->results();
 ```
 
+### Inline strategy config
+
+For a simple model you can skip the strategy class and put the [parameter config](strategies.md#parameter-config) on the model as `$strategyConfig`. `results()` builds a strategy from it:
+
+```php
+use Myerscode\Laravel\QueryStrategies\Clause\ContainsClause;
+
+class Product extends Model
+{
+    public array $strategyConfig = [
+        'name',
+        'search' => [
+            'column' => 'name',
+            'filter' => ContainsClause::class,
+        ],
+    ];
+}
+
+$paginated = filter(Product::class)->results();
+```
+
+When a model has both, `$strategyConfig` wins over `$strategy`. If neither is set and no strategy is passed, `results()` throws `BuilderNotSetException`.
+
+You can also pass a config array straight to `with()` or `results()`:
+
+```php
+$paginated = filter(Product::class)->results(['name', 'category_id']);
+
+$filter = filter(Product::class)->with(['name', 'category_id']);
+```
+
 ## Filter Methods
 
 `apply()` runs everything in one call: field selection, filters, ordering, limiting, eager loads, accessor appending, and pagination. But you can also call each step individually:
