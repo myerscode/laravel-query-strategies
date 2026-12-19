@@ -3,8 +3,6 @@
   <img alt="laravel-query-strategies" src="art/laravel-query-strategies-banner-light.png">
 </picture>
 
-# Laravel Query Strategies
-
 Build safe, flexible API endpoints by turning URL query parameters into Eloquent queries. Define a strategy that controls exactly which filters, sorts, fields, and relationships your API consumers can use.
 
 [![Latest Stable Version](https://poser.pugx.org/myerscode/laravel-query-strategies/v/stable)](https://packagist.org/packages/myerscode/laravel-query-strategies)
