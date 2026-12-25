@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [13.0.2] - 2026-12-25
+### Bug Fixes
+- [`b4c6d60`](https://github.com/myerscode/laravel-query-strategies/commit/b4c6d600bc14a32024632105854fb2ff94e5f34a) - **ci**: run dependabot auto-merge on pull_request *(PR [#12](https://github.com/myerscode/laravel-query-strategies/pull/12) by [@oniice](https://github.com/oniice))*
+
+
 ## [13.0.1] - 2026-10-31
 ### New Features
 - [`9f10158`](https://github.com/myerscode/laravel-query-strategies/commit/9f10158aa690f56a1c7abc1e76689794ce80c5ca) - **ci**: add shared dependabot auto-merge *(PR [#4](https://github.com/myerscode/laravel-query-strategies/pull/4) by [@oniice](https://github.com/oniice))*
@@ -52,3 +57,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 [13.0.0]: https://github.com/myerscode/laravel-query-strategies/compare/10.0.0...13.0.0
 [13.0.1]: https://github.com/myerscode/laravel-query-strategies/compare/13.0.0...13.0.1
+[13.0.2]: https://github.com/myerscode/laravel-query-strategies/compare/13.0.1...13.0.2
